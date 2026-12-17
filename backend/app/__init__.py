@@ -1,0 +1,3 @@
+"""
+EduAdapt AI - Application Package
+"""

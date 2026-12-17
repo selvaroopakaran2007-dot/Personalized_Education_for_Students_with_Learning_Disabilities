@@ -1,0 +1,123 @@
+{
+  "Logistic Regression": {
+    "name": "Logistic Regression",
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1": 100.0,
+    "roc_auc": 100.0,
+    "training_time": 0.004405021667480469,
+    "prediction_time": 9.918212890625e-05,
+    "confusion_matrix": [
+      [
+        64,
+        0
+      ],
+      [
+        0,
+        36
+      ]
+    ],
+    "reason": "Highest Accuracy (100.00%) with F1 Score 100.00% and ROC-AUC 100.00%."
+  },
+  "Decision Tree": {
+    "name": "Decision Tree",
+    "accuracy": 87.0,
+    "precision": 76.74418604651163,
+    "recall": 91.66666666666666,
+    "f1": 83.54430379746836,
+    "roc_auc": 88.02083333333333,
+    "training_time": 0.0012612342834472656,
+    "prediction_time": 7.081031799316406e-05,
+    "confusion_matrix": [
+      [
+        54,
+        10
+      ],
+      [
+        3,
+        33
+      ]
+    ]
+  },
+  "Random Forest": {
+    "name": "Random Forest",
+    "accuracy": 95.0,
+    "precision": 87.8048780487805,
+    "recall": 100.0,
+    "f1": 93.5064935064935,
+    "roc_auc": 98.58940972222223,
+    "training_time": 0.05687880516052246,
+    "prediction_time": 0.0025191307067871094,
+    "confusion_matrix": [
+      [
+        59,
+        5
+      ],
+      [
+        0,
+        36
+      ]
+    ]
+  },
+  "Gradient Boosting": {
+    "name": "Gradient Boosting",
+    "accuracy": 88.0,
+    "precision": 80.0,
+    "recall": 88.88888888888889,
+    "f1": 84.21052631578947,
+    "roc_auc": 96.39756944444444,
+    "training_time": 0.046775102615356445,
+    "prediction_time": 0.0002849102020263672,
+    "confusion_matrix": [
+      [
+        56,
+        8
+      ],
+      [
+        4,
+        32
+      ]
+    ]
+  },
+  "Support Vector Machine (SVM)": {
+    "name": "Support Vector Machine (SVM)",
+    "accuracy": 94.0,
+    "precision": 89.47368421052632,
+    "recall": 94.44444444444444,
+    "f1": 91.8918918918919,
+    "roc_auc": 99.00173611111111,
+    "training_time": 0.007773876190185547,
+    "prediction_time": 0.0008447170257568359,
+    "confusion_matrix": [
+      [
+        60,
+        4
+      ],
+      [
+        2,
+        34
+      ]
+    ]
+  },
+  "K-Nearest Neighbors (KNN)": {
+    "name": "K-Nearest Neighbors (KNN)",
+    "accuracy": 93.0,
+    "precision": 89.1891891891892,
+    "recall": 91.66666666666666,
+    "f1": 90.41095890410958,
+    "roc_auc": 97.43923611111111,
+    "training_time": 0.0020630359649658203,
+    "prediction_time": 0.0008530616760253906,
+    "confusion_matrix": [
+      [
+        60,
+        4
+      ],
+      [
+        3,
+        33
+      ]
+    ]
+  }
+}

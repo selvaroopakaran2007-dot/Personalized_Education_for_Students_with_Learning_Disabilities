@@ -1,0 +1,126 @@
+{
+  "accuracy": 96.0,
+  "training_time": 2.7,
+  "history": [
+    {
+      "epoch": 1,
+      "train_acc": 55.8,
+      "val_acc": 79.0,
+      "loss": 0.689
+    },
+    {
+      "epoch": 2,
+      "train_acc": 88.0,
+      "val_acc": 88.0,
+      "loss": 0.634
+    },
+    {
+      "epoch": 3,
+      "train_acc": 88.5,
+      "val_acc": 86.0,
+      "loss": 0.479
+    },
+    {
+      "epoch": 4,
+      "train_acc": 86.3,
+      "val_acc": 85.0,
+      "loss": 0.352
+    },
+    {
+      "epoch": 5,
+      "train_acc": 89.2,
+      "val_acc": 90.0,
+      "loss": 0.283
+    },
+    {
+      "epoch": 6,
+      "train_acc": 93.0,
+      "val_acc": 89.0,
+      "loss": 0.215
+    },
+    {
+      "epoch": 7,
+      "train_acc": 91.5,
+      "val_acc": 91.0,
+      "loss": 0.186
+    },
+    {
+      "epoch": 8,
+      "train_acc": 92.8,
+      "val_acc": 92.0,
+      "loss": 0.195
+    },
+    {
+      "epoch": 9,
+      "train_acc": 93.3,
+      "val_acc": 91.0,
+      "loss": 0.161
+    },
+    {
+      "epoch": 10,
+      "train_acc": 94.2,
+      "val_acc": 93.0,
+      "loss": 0.142
+    },
+    {
+      "epoch": 11,
+      "train_acc": 95.2,
+      "val_acc": 92.0,
+      "loss": 0.133
+    },
+    {
+      "epoch": 12,
+      "train_acc": 95.7,
+      "val_acc": 92.0,
+      "loss": 0.112
+    },
+    {
+      "epoch": 13,
+      "train_acc": 95.2,
+      "val_acc": 93.0,
+      "loss": 0.113
+    },
+    {
+      "epoch": 14,
+      "train_acc": 95.2,
+      "val_acc": 95.0,
+      "loss": 0.111
+    },
+    {
+      "epoch": 15,
+      "train_acc": 96.0,
+      "val_acc": 94.0,
+      "loss": 0.088
+    },
+    {
+      "epoch": 16,
+      "train_acc": 96.7,
+      "val_acc": 94.0,
+      "loss": 0.073
+    },
+    {
+      "epoch": 17,
+      "train_acc": 96.7,
+      "val_acc": 96.0,
+      "loss": 0.079
+    },
+    {
+      "epoch": 18,
+      "train_acc": 96.0,
+      "val_acc": 95.0,
+      "loss": 0.087
+    },
+    {
+      "epoch": 19,
+      "train_acc": 97.5,
+      "val_acc": 95.0,
+      "loss": 0.07
+    },
+    {
+      "epoch": 20,
+      "train_acc": 97.5,
+      "val_acc": 93.0,
+      "loss": 0.054
+    }
+  ]
+}

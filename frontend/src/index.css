@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-slate-50 text-navy-950;
+    line-height: 1.6;
+  }
+  .dark body {
+    @apply bg-navy-950 text-slate-200;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  *:focus-visible {
+    @apply outline-none ring-2 ring-navy-500 ring-offset-2 ring-offset-white dark:ring-offset-navy-950;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-medium text-sm transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-navy-900 text-white hover:bg-navy-800 shadow-soft hover:shadow-card;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-navy-900 border border-slate-200 hover:border-navy-300 hover:bg-slate-50 dark:bg-navy-900 dark:text-slate-100 dark:border-navy-700;
+  }
+  .btn-ghost {
+    @apply btn text-navy-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-navy-800;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-slate-200 shadow-soft dark:bg-navy-900 dark:border-navy-800;
+  }
+  .card-hover {
+    @apply card transition-all duration-200 hover:shadow-card hover:border-navy-200 dark:hover:border-navy-700;
+  }
+  .input {
+    @apply w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-navy-950 placeholder-slate-400 transition-colors focus:border-navy-400 focus:ring-2 focus:ring-navy-100 dark:bg-navy-900 dark:border-navy-700 dark:text-slate-100;
+  }
+  .label {
+    @apply block text-sm font-medium text-navy-800 dark:text-slate-300 mb-1.5;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium;
+  }
+  .badge-success { @apply badge bg-success-100 text-success-700; }
+  .badge-warning { @apply badge bg-warning-100 text-warning-600; }
+  .badge-error { @apply badge bg-error-100 text-error-700; }
+  .badge-navy { @apply badge bg-navy-100 text-navy-700; }
+  .badge-accent { @apply badge bg-accent-100 text-accent-700; }
+  .section-pad { @apply py-20 px-6; }
+  .container-max { @apply max-w-7xl mx-auto; }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { @apply bg-slate-300 rounded-full; }
+  .scrollbar-thin::-webkit-scrollbar-track { @apply bg-transparent; }
+  .dark .scrollbar-thin::-webkit-scrollbar-thumb { @apply bg-navy-700; }
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-slate-200/60;
+  }
+  .dark .glass {
+    @apply bg-navy-900/70 border-navy-800/60;
+  }
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-navy-600 to-accent-500;
+  }
+  .skeleton {
+    @apply bg-slate-200 rounded animate-shimmer dark:bg-navy-800;
+    background-image: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    background-size: 1000px 100%;
+  }
+}
+
+/* High contrast mode */
+.high-contrast {
+  --hc-text: #000000;
+  --hc-bg: #ffffff;
+  --hc-border: #000000;
+}
+.high-contrast body { color: #000 !important; background: #fff !important; }
+.high-contrast .card { border-color: #000 !important; border-width: 2px !important; box-shadow: none !important; }
+.high-contrast .btn-primary { background: #000 !important; color: #fff !important; border: 2px solid #000 !important; }
+.high-contrast .btn-secondary { border: 2px solid #000 !important; color: #000 !important; }
+.high-contrast a { text-decoration: underline; }
+
+/* Reduced motion */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Font size scaling */
+.font-scale-lg { font-size: 1.125rem; }
+.font-scale-xl { font-size: 1.25rem; }
+.font-scale-2xl { font-size: 1.375rem; }
+
+/* Dyslexia-friendly spacing */
+.text-spacing-loose { letter-spacing: 0.05em; word-spacing: 0.1em; line-height: 1.8; }
+
+/* Custom scrollbar for page */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { @apply bg-slate-300 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-slate-400; }
+::-webkit-scrollbar-track { @apply bg-transparent; }
+.dark ::-webkit-scrollbar-thumb { @apply bg-navy-700; }
